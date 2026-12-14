@@ -4,7 +4,7 @@ API em Java 21 e Spring Boot para simular o custo de capital de giro e antecipa√
 
 ## Executar localmente
 
-Instale o JDK 21 e o Maven 3.6.3 ou superior. Abra o terminal na pasta `cotacao-pj-spring` e execute:
+Instale o JDK 21 e o Maven 3.6.3 ou superior. Abra o terminal na pasta `SimulateWorkingCapitalQuote` e execute:
 
 ```shell
 mvn spring-boot:run
