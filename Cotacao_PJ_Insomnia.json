@@ -1,0 +1,96 @@
+{
+  "info": {
+    "name": "Cotação PJ",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Capital de giro — aprovada",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8080/api/cotacoes",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"produto\": \"CAPITAL_GIRO\",\n  \"valor\": 10000,\n  \"mesesDeAtividade\": 24,\n  \"inadimplente\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Antecipação de recebíveis — aprovada",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8080/api/cotacoes",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"produto\": \"ANTECIPACAO_RECEBIVEIS\",\n  \"valor\": 20000,\n  \"mesesDeAtividade\": 12,\n  \"inadimplente\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Inadimplência — recusada",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8080/api/cotacoes",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"produto\": \"CAPITAL_GIRO\",\n  \"valor\": 150000,\n  \"mesesDeAtividade\": 3,\n  \"inadimplente\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Valor zero — HTTP 400",
+      "request": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8080/api/cotacoes",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"produto\": \"CAPITAL_GIRO\",\n  \"valor\": 0,\n  \"mesesDeAtividade\": 24,\n  \"inadimplente\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    }
+  ]
+}
